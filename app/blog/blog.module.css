@@ -1,0 +1,56 @@
+.blog {
+  max-width: 44rem;
+  overflow-wrap: anywhere;
+}
+
+.blog figure {
+  margin: 1em 0;
+}
+
+.blog img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.body {
+  line-height: 1.5;
+}
+
+.body blockquote {
+  margin-inline: 0;
+  padding-left: 1em;
+  border-left: 3px solid #ccc;
+}
+
+.body pre,
+.body table {
+  display: block;
+  overflow-x: auto;
+}
+
+.body pre {
+  padding: 1em;
+  background: #f5f5f5;
+}
+
+.body table {
+  border-collapse: collapse;
+  overflow-wrap: normal;
+}
+
+.body th,
+.body td {
+  padding: 0.3em 0.6em;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.author {
+  display: flex;
+  align-items: flex-start;
+  gap: 1em;
+  margin-top: 2em;
+  padding-top: 1em;
+  border-top: 1px solid #ccc;
+}
